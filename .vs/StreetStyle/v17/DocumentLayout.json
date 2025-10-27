@@ -1,0 +1,345 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\platforms\\windows\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\platforms\\windows\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lanchonete3B\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\usuario.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\usuario.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\views\\sobre.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\views\\sobre.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\usuario.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\usuario.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\views\\sobre.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\views\\sobre.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\views\\principal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\views\\principal.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\views\\principal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\views\\principal.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|c:\\users\\joaoe\\source\\repos\\lanchonete3bb\\lanchonete3b\\model\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E66258-6982-4377-BD21-090BF9CE7BB9}|Lanchonete3B\\StreetStyle.csproj|solutionrelative:lanchonete3b\\model\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "Lanchonete3B\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:48:41.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Platforms\\Windows\\App.xaml",
+              "RelativeDocumentMoniker": "Lanchonete3B\\Platforms\\Windows\\App.xaml",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Platforms\\Windows\\App.xaml",
+              "RelativeToolTip": "Lanchonete3B\\Platforms\\Windows\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T15:47:37.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Usuario.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Usuario.xaml.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\Usuario.xaml.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Usuario.xaml.cs",
+              "RelativeToolTip": "Lanchonete3B\\Usuario.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:45:31.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\Platforms\\Windows\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeToolTip": "Lanchonete3B\\Platforms\\Windows\\App.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wBIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:45:07.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\App.xaml.cs",
+              "RelativeToolTip": "Lanchonete3B\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T02:46:39.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\AppShell.xaml.cs",
+              "RelativeToolTip": "Lanchonete3B\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T02:46:54.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\App.xaml",
+              "RelativeDocumentMoniker": "Lanchonete3B\\App.xaml",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\App.xaml",
+              "RelativeToolTip": "Lanchonete3B\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T02:46:33.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Usuario.xaml",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Usuario.xaml",
+              "RelativeDocumentMoniker": "Lanchonete3B\\Usuario.xaml",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Usuario.xaml",
+              "RelativeToolTip": "Lanchonete3B\\Usuario.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T15:34:57.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "Lanchonete3B\\Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "Lanchonete3B\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T14:54:35.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Sobre.xaml",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\Sobre.xaml",
+              "RelativeDocumentMoniker": "Lanchonete3B\\Views\\Sobre.xaml",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\Sobre.xaml",
+              "RelativeToolTip": "Lanchonete3B\\Views\\Sobre.xaml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T15:32:46.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\AppShell.xaml",
+              "RelativeDocumentMoniker": "Lanchonete3B\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\AppShell.xaml",
+              "RelativeToolTip": "Lanchonete3B\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T02:46:45.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Principal.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\Principal.xaml.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\Views\\Principal.xaml.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\Principal.xaml.cs",
+              "RelativeToolTip": "Lanchonete3B\\Views\\Principal.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T02:16:24.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Principal.xaml",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\Principal.xaml",
+              "RelativeDocumentMoniker": "Lanchonete3B\\Views\\Principal.xaml",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\Principal.xaml",
+              "RelativeToolTip": "Lanchonete3B\\Views\\Principal.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T02:02:07.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "Lanchonete3B\\Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:56:35.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\MauiProgram.cs",
+              "RelativeToolTip": "Lanchonete3B\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:34:42.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Lanchonete3B\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\MainPage.xaml",
+              "RelativeToolTip": "Lanchonete3B\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T01:39:37.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GlobalXmlns.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\GlobalXmlns.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\GlobalXmlns.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\GlobalXmlns.cs",
+              "RelativeToolTip": "Lanchonete3B\\GlobalXmlns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:33:42.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Sobre.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\Sobre.xaml.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\Views\\Sobre.xaml.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Views\\Sobre.xaml.cs",
+              "RelativeToolTip": "Lanchonete3B\\Views\\Sobre.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:32:57.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\MainPage.xaml.cs",
+              "RelativeToolTip": "Lanchonete3B\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T01:50:52.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Model\\Produto.cs",
+              "RelativeDocumentMoniker": "Lanchonete3B\\Model\\Produto.cs",
+              "ToolTip": "C:\\Users\\joaoe\\source\\repos\\Lanchonete3Bb\\Lanchonete3B\\Model\\Produto.cs",
+              "RelativeToolTip": "Lanchonete3B\\Model\\Produto.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T02:19:57.114Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

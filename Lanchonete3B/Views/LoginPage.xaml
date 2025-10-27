@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="StreetStyle.Views.LoginPage"
+             Title="LoginPage"
+             BackgroundColor="White">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+
+        <Image
+     Source="logoloja.png"
+     HeightRequest="280"
+     Aspect="AspectFit"
+    />
+        
+        <Label Text="Faça seu Login"
+               FontSize="28"
+               HorizontalOptions="Center"
+               FontAttributes="Bold"
+               TextColor="Black" />
+
+        <Frame CornerRadius="10" Padding="5" BackgroundColor="#f2f2f2" HasShadow="False">
+            <Entry x:Name="usuarioEntry"
+                   Placeholder="Usuário"
+                   PlaceholderColor="Gray"
+                   TextColor="Black"
+                   BackgroundColor="Transparent" />
+        </Frame>
+
+        <Frame CornerRadius="10" Padding="5" BackgroundColor="#f2f2f2" HasShadow="False">
+            <Entry x:Name="senhaEntry"
+                   Placeholder="Senha"
+                   IsPassword="True"
+                   PlaceholderColor="Gray"
+                   TextColor="Black"
+                   BackgroundColor="Transparent" />
+        </Frame>
+
+        <Button Text="Entrar"
+                BackgroundColor="Black"
+                TextColor="White"
+                HeightRequest="50"
+                CornerRadius="25"
+                Clicked="Entrar_Clicked" />
+
+        <Label Text="Esqueceu sua senha?"
+               FontAttributes="Italic"
+               HorizontalOptions="Center"
+               TextColor="Gray"
+               FontSize="14" />
+
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

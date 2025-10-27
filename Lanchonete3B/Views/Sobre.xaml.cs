@@ -1,4 +1,4 @@
-namespace Lanchonete3B.Views;
+namespace StreetStyle.Views;
 
 public partial class Sobre : ContentPage
 {

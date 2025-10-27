@@ -1,7 +1,7 @@
 ﻿
 using Microsoft.Extensions.Logging;
 
-namespace Lanchonete3B
+namespace StreetStyle
 {
     public static class MauiProgram
     {

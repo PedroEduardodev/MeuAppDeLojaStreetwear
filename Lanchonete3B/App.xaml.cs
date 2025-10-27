@@ -1,4 +1,4 @@
-﻿namespace Lanchonete3B
+﻿namespace StreetStyle
 {
     public partial class App : Application
     {
